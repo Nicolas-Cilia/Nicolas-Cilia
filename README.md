@@ -1,11 +1,4 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <img src="assets/banner-light.svg" alt="Nicolas Cilia — software for the shop floor, CS at the University of Oregon, graduating June 2027" width="100%" />
-  </picture>
-</div>
-
-Hey, I'm **Nicolas** — a CS senior at the University of Oregon (June 2027). I like building software that lives next to the machines, from a summer on a 3D print farm to the small IT business I started in high school.
+Hey, I'm **Nicolas**, a CS senior at the University of Oregon (June 2027). I like building software that lives next to the machines, from a summer on a 3D print farm to the small IT business I started in high school.
 
 [nicolas-cilia.com](https://nicolas-cilia.com) · [LinkedIn](https://www.linkedin.com/in/nicolas-cilia/)
 
