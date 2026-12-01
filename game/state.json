@@ -1,0 +1,12 @@
+{
+  "game_number": 1,
+  "board": [[], [], [], [], [], [], []],
+  "turn": "red",
+  "moves": [],
+  "wins": {
+    "red": 0,
+    "yellow": 0,
+    "draw": 0
+  },
+  "last_finished": null
+}
