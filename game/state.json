@@ -1,8 +1,24 @@
 {
   "game_number": 1,
-  "board": [[], [], [], [], [], [], []],
-  "turn": "red",
-  "moves": [],
+  "board": [
+    [],
+    [],
+    [],
+    [
+      "red"
+    ],
+    [],
+    [],
+    []
+  ],
+  "turn": "yellow",
+  "moves": [
+    {
+      "column": 4,
+      "color": "red",
+      "by": "Nicolas-Cilia"
+    }
+  ],
   "wins": {
     "red": 0,
     "yellow": 0,
