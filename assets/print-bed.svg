@@ -223,8 +223,9 @@
 <path d="M 266.3 427.3 A 23.4 23.4 0 0 1 300.0 427.3" fill="none" stroke="#072E64" stroke-width="2.4" stroke-linecap="round" opacity="0.35"/>
 <circle cx="350.0" cy="443.7" r="30.2" fill="#0A3A7C"/>
 <circle cx="350.0" cy="443.7" r="27.0" fill="#072E64"/>
-<circle cx="350.0" cy="443.7" r="24.6" fill="#E53935" stroke="#B71C1C" stroke-width="2.2"/>
-<ellipse cx="342.1" cy="434.3" rx="9.3" ry="5.4" fill="#FFCDD2" opacity="0.7"/>
+<circle cx="350.0" cy="443.7" r="24.6" fill="#E8EAED"/>
+<circle cx="350.0" cy="443.7" r="23.8" fill="none" stroke="#B4B9C4" stroke-width="1.6" opacity="0.55"/>
+<path d="M 333.2 427.3 A 23.4 23.4 0 0 1 366.8 427.3" fill="none" stroke="#072E64" stroke-width="2.4" stroke-linecap="round" opacity="0.35"/>
 <circle cx="416.9" cy="443.7" r="30.2" fill="#0A3A7C"/>
 <circle cx="416.9" cy="443.7" r="27.0" fill="#072E64"/>
 <circle cx="416.9" cy="443.7" r="24.6" fill="#E8EAED"/>

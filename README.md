@@ -12,7 +12,7 @@ Hey, I'm **Nicolas** — a CS senior at the University of Oregon (June 2027). I 
 <!-- print-bed:start -->
 ## Connect Four
 
-**Yellow to drop.** Click a column, submit the issue, and the bot drops your disc.
+**Red to drop.** Click a column, submit the issue, and the bot drops your disc.
 
 <div align="center">
   <img src="assets/print-bed.svg" alt="Connect Four board" width="460" />
@@ -20,7 +20,7 @@ Hey, I'm **Nicolas** — a CS senior at the University of Oregon (June 2027). I 
 
 <p align="center"><a href="https://github.com/Nicolas-Cilia/Nicolas-Cilia/issues/new?title=print%7C1&body=Drop%20a%20disc%20in%20column%201.%0A%0AYou%20don%27t%20need%20to%20edit%20this%20page.%20Click%20Submit%20/%20Create%20to%20open%20the%20issue.%20A%20GitHub%20Action%20will%20place%20the%20piece%2C%20update%20the%20README%2C%20and%20close%20the%20issue."><strong>1</strong></a> · <a href="https://github.com/Nicolas-Cilia/Nicolas-Cilia/issues/new?title=print%7C2&body=Drop%20a%20disc%20in%20column%202.%0A%0AYou%20don%27t%20need%20to%20edit%20this%20page.%20Click%20Submit%20/%20Create%20to%20open%20the%20issue.%20A%20GitHub%20Action%20will%20place%20the%20piece%2C%20update%20the%20README%2C%20and%20close%20the%20issue."><strong>2</strong></a> · <a href="https://github.com/Nicolas-Cilia/Nicolas-Cilia/issues/new?title=print%7C3&body=Drop%20a%20disc%20in%20column%203.%0A%0AYou%20don%27t%20need%20to%20edit%20this%20page.%20Click%20Submit%20/%20Create%20to%20open%20the%20issue.%20A%20GitHub%20Action%20will%20place%20the%20piece%2C%20update%20the%20README%2C%20and%20close%20the%20issue."><strong>3</strong></a> · <a href="https://github.com/Nicolas-Cilia/Nicolas-Cilia/issues/new?title=print%7C4&body=Drop%20a%20disc%20in%20column%204.%0A%0AYou%20don%27t%20need%20to%20edit%20this%20page.%20Click%20Submit%20/%20Create%20to%20open%20the%20issue.%20A%20GitHub%20Action%20will%20place%20the%20piece%2C%20update%20the%20README%2C%20and%20close%20the%20issue."><strong>4</strong></a> · <a href="https://github.com/Nicolas-Cilia/Nicolas-Cilia/issues/new?title=print%7C5&body=Drop%20a%20disc%20in%20column%205.%0A%0AYou%20don%27t%20need%20to%20edit%20this%20page.%20Click%20Submit%20/%20Create%20to%20open%20the%20issue.%20A%20GitHub%20Action%20will%20place%20the%20piece%2C%20update%20the%20README%2C%20and%20close%20the%20issue."><strong>5</strong></a> · <a href="https://github.com/Nicolas-Cilia/Nicolas-Cilia/issues/new?title=print%7C6&body=Drop%20a%20disc%20in%20column%206.%0A%0AYou%20don%27t%20need%20to%20edit%20this%20page.%20Click%20Submit%20/%20Create%20to%20open%20the%20issue.%20A%20GitHub%20Action%20will%20place%20the%20piece%2C%20update%20the%20README%2C%20and%20close%20the%20issue."><strong>6</strong></a> · <a href="https://github.com/Nicolas-Cilia/Nicolas-Cilia/issues/new?title=print%7C7&body=Drop%20a%20disc%20in%20column%207.%0A%0AYou%20don%27t%20need%20to%20edit%20this%20page.%20Click%20Submit%20/%20Create%20to%20open%20the%20issue.%20A%20GitHub%20Action%20will%20place%20the%20piece%2C%20update%20the%20README%2C%20and%20close%20the%20issue."><strong>7</strong></a></p>
 
-Recent: Red col 4 (@Nicolas-Cilia) Game #1 — Red 0 · Yellow 0 · draws 0.
+Game #1 — Red 0 · Yellow 0 · draws 0.
 <!-- print-bed:end -->
 
 ## 🖨️ Selected work
